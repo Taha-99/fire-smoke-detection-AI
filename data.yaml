@@ -1,0 +1,5 @@
+train: C:/Users/Legion/Desktop/FASDD_DB/train/images
+val: C:/Users/Legion/Desktop/FASDD_DB/val/images
+
+nc: 2
+names: ['fire', 'smoke']

@@ -1,0 +1,11 @@
+*.pt
+*.onnx
+*.tflite
+*.weights
+venv/
+.env
+.vscode/
+__pycache__/
+*.pyc
+
+!runs/detect/fire_smoke_person_detector7/weights/best.pt
